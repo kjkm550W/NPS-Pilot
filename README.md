@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# NPS-Pilot
-NPS内网穿透客户端程序
-=======
 # NPS Pilot
 
 NPS Pilot 是面向 [djylb/nps](https://github.com/djylb/nps) 的 Windows 桌面客户端与隧道管理工具。它把官方 `npc.exe` 的启动、nps 登录验证、在线状态、到期时间、隧道管理和 P2P 连接整合到一个界面中，不需要手工编辑 `npc.conf` 或拼接命令行参数。
@@ -316,4 +312,3 @@ source/nps-core-patch/          定制核心源码修改
 
 宇梦科技  
 项目主页：<https://blog.yumeng-kj.com/>
->>>>>>> be093d5 (first commit)
