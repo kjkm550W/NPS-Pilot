@@ -2,12 +2,6 @@
 
 NPS Pilot 是面向 [djylb/nps](https://github.com/djylb/nps) 的 Windows 桌面客户端与隧道管理工具。它把官方 `npc.exe` 的启动、nps 登录验证、在线状态、到期时间、隧道管理和 P2P 连接整合到一个界面中，不需要手工编辑 `npc.conf` 或拼接命令行参数。
 
-> 当前版本：**v1.4.6**  
-> 技术栈：.NET 8 / WPF  
-> 平台：Windows 10 / 11 x64  
-> 测试服务端：nps v0.35.6  
-> 发布者：宇梦科技
-
 ## 功能概览
 
 ### 主页工作台
@@ -92,8 +86,8 @@ NPS Pilot 是面向 [djylb/nps](https://github.com/djylb/nps) 的 Windows 桌面
 访问日志示例：
 
 ```text
-[访客] time=... level=INFO module=core src_ip=XX.XX.XX.XX src_port=25932
-       target=127.0.0.1:22429 msg="visitor connection"
+[访客] time=... level=INFO module=core src_ip=******** src_port=21948
+       target=127.0.0.1:22729 msg="visitor connection"
 ```
 
 > 访客 IP 由内置定制 NPC 核心直接记录，不依赖 nps 服务端日志接口，也不需要 nps 管理员网页账号。
@@ -113,7 +107,7 @@ NPS Pilot 是面向 [djylb/nps](https://github.com/djylb/nps) 的 Windows 桌面
 运行：
 
 ```text
-NpsPilot-Setup-1.4.6.exe
+NpsPilot-Setup-1.5.0.exe
 ```
 
 安装程序会请求管理员权限，用于注册 NPC Windows 服务和创建开始菜单/桌面快捷方式。
@@ -221,13 +215,13 @@ dist\NpsPilot-win-x64.zip
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass `
-  -File .\installer\build-installer.ps1 -Version 1.4.6 -SkipAppBuild
+  -File .\installer\build-installer.ps1 -Version 1.5.0 -SkipAppBuild
 ```
 
 输出：
 
 ```text
-dist\NpsPilot-Setup-1.4.6.exe
+dist\NpsPilot-Setup-1.5.0.exe
 ```
 
 安装程序是一个自包含的 .NET Framework WinForms 引导程序，会把 `NpsPilot-win-x64.zip` 嵌入到 EXE 资源中。
@@ -248,7 +242,7 @@ source\nps-core-patch\exit.go
 src_ip、src_port、target、network
 ```
 
-上游项目：<https://github.com/djylb/nps>
+**上游项目**：<https://github.com/djylb/nps>
 
 ## 项目结构
 
@@ -267,7 +261,6 @@ src/NpsPilot/
 installer/
   Installer.cs                  WinForms 安装程序
   build-installer.ps1           安装程序构建脚本
-docs/screenshots/               界面截图
 releases/                       GitHub 发布产物
 source/nps-core-patch/          定制核心源码修改
 ```

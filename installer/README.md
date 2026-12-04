@@ -5,7 +5,7 @@
 最终用户只需要运行一个文件：
 
 ```text
-dist\NpsPilot-Setup-1.4.6.exe
+dist\NpsPilot-Setup-1.5.0.exe
 ```
 
 安装器会把应用装到：
@@ -40,7 +40,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\build-installer.
 输出：
 
 ```text
-dist\NpsPilot-Setup-1.4.6.exe
+dist\NpsPilot-Setup-1.5.0.exe
 ```
 
 安装器本身使用 Windows 自带的 **.NET Framework 4.8** 编译，Windows 10/11 默认具备，不需要额外安装运行时。它会在安装前检测 **.NET 8 Desktop Runtime**（NPS Pilot 本体需要）；缺少时会打开微软官方下载页。
@@ -81,7 +81,7 @@ Inno Setup 的安装向导、开始菜单和卸载项更规范。安装 [Inno Se
 iscc.exe .\installer\NpsPilot.iss
 ```
 
-输出同样是 `dist\NpsPilot-Setup-1.4.6.exe`。`.iss` 已包含：
+输出同样是 `dist\NpsPilot-Setup-1.5.0.exe`。`.iss` 已包含：
 
 - 全机安装，需要管理员权限；
 - 可选桌面快捷方式；
@@ -131,7 +131,7 @@ NPS Pilot 会优先读取「设置 → 软件更新」里的应用更新清单�
 未签名的 EXE 会触发 SmartScreen。准备代码签名证书后：
 
 ```powershell
-signtool sign /fd SHA256 /td SHA256 /tr http://timestamp.digicert.com /a "dist\NpsPilot-Setup-1.4.6.exe"
+signtool sign /fd SHA256 /td SHA256 /tr http://timestamp.digicert.com /a "dist\NpsPilot-Setup-1.5.0.exe"
 ```
 
 同时建议对 `NpsPilot.exe` 签名。签名文件不要提交到源码仓库。

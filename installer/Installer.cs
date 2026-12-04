@@ -13,8 +13,8 @@ using Microsoft.Win32;
 [assembly: AssemblyTitle("NPS Pilot Setup")]
 [assembly: AssemblyProduct("NPS Pilot")]
 [assembly: AssemblyCompany("宇梦科技")]
-[assembly: AssemblyVersion("1.4.6.0")]
-[assembly: AssemblyFileVersion("1.4.6.0")]
+[assembly: AssemblyVersion("1.5.0.0")]
+[assembly: AssemblyFileVersion("1.5.0.0")]
 
 namespace NpsPilot.Setup
 {
@@ -45,7 +45,7 @@ namespace NpsPilot.Setup
     internal sealed class SetupForm : Form
     {
         private const string AppName = "NPS Pilot";
-        private const string AppVersion = "1.4.6";
+        private const string AppVersion = "1.5.0";
         private const string PayloadResource = "payload.zip";
         private string _installDir = Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles),

@@ -7,6 +7,7 @@ public static class AppInfo
     public const string Name = "NPS Pilot";
     public const string ChineseName = "NPS 内网穿透客户端";
     public const string RepoUrl = "https://github.com/djylb/nps";
+    public const string ProjectUrl = "https://github.com/kjkm550W/NPS-Pilot";
     public const string DocsUrl = "https://d-jy.net/docs/nps/#/";
     public const string ReleasesUrl = "https://github.com/djylb/nps/releases";
     public const string LatestReleaseApi = "https://api.github.com/repos/djylb/nps/releases/latest";
@@ -21,7 +22,7 @@ public static class AppInfo
         get
         {
             var v = Assembly.GetExecutingAssembly().GetName().Version;
-            return v is null ? "1.4.6" : $"{v.Major}.{v.Minor}.{v.Build}";
+            return v is null ? "1.5.0" : $"{v.Major}.{v.Minor}.{v.Build}";
         }
     }
 

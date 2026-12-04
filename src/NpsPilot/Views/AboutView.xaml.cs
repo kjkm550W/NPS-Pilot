@@ -331,6 +331,7 @@ public partial class AboutView : UserControl
     private void OpenInstallDir_Click(object sender, RoutedEventArgs e) => OpenFolder(AppContext.BaseDirectory);
 
     private void OpenRepo_Click(object sender, RoutedEventArgs e) => OpenUrl(AppInfo.RepoUrl);
+    private void OpenProject_Click(object sender, RoutedEventArgs e) => OpenUrl(AppInfo.ProjectUrl);
 
     private void OpenDocs_Click(object sender, RoutedEventArgs e) => OpenUrl(AppInfo.DocsUrl);
 

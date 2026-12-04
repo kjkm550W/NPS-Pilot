@@ -3,7 +3,7 @@
 ; The app must be published to dist\NpsPilot first (see README).
 
 #define MyAppName "NPS Pilot"
-#define MyAppVersion "1.4.6"
+#define MyAppVersion "1.5.0"
 #define MyAppPublisher "宇梦科技"
 #define MyAppExeName "NpsPilot.exe"
 #define ProjectRoot ".."

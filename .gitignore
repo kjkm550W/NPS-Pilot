@@ -1,0 +1,11 @@
+﻿# Build outputs
+bin/
+obj/
+dist/
+.vs/
+
+# Local data
+*.user
+*.log
+settings.json
+tools/
