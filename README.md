@@ -92,8 +92,8 @@ NPS Pilot 是面向 [djylb/nps](https://github.com/djylb/nps) 的 Windows 桌面
 访问日志示例：
 
 ```text
-[访客] time=... level=INFO module=core src_ip=42.80.117.156 src_port=21948
-       target=127.0.0.1:22729 msg="visitor connection"
+[访客] time=... level=INFO module=core src_ip=XX.XX.XX.XX src_port=25932
+       target=127.0.0.1:22429 msg="visitor connection"
 ```
 
 > 访客 IP 由内置定制 NPC 核心直接记录，不依赖 nps 服务端日志接口，也不需要 nps 管理员网页账号。
