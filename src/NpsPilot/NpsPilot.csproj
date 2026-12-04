@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>NpsPilot</AssemblyName>
+    <RootNamespace>NpsPilot</RootNamespace>
+    <Version>1.4.6</Version>
+    <FileVersion>1.4.6.0</FileVersion>
+    <AssemblyVersion>1.4.6.0</AssemblyVersion>
+    <AssemblyTitle>NPS Pilot</AssemblyTitle>
+    <Product>NPS Pilot</Product>
+    <Company>宇梦科技</Company>
+    <Description>Windows desktop client and tunnel manager for djylb/nps</Description>
+    <Copyright>GPL-3.0 · 宇梦科技 · based on djylb/nps</Copyright>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\app.png" />
+    <None Update="Assets\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="update.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="core\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,94 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Core palette -->
+    <SolidColorBrush x:Key="BgBrush" Color="#0A111D" />
+    <SolidColorBrush x:Key="CardBrush" Color="#111B2B" />
+    <SolidColorBrush x:Key="PrimaryBrush" Color="#3B82F6" />
+    <SolidColorBrush x:Key="PrimaryDarkBrush" Color="#2563EB" />
+    <SolidColorBrush x:Key="TealBrush" Color="#2DD4BF" />
+    <SolidColorBrush x:Key="TextBrush" Color="#E8EEF7" />
+    <SolidColorBrush x:Key="MutedBrush" Color="#8DA2BA" />
+    <SolidColorBrush x:Key="BorderBrush" Color="#223147" />
+    <SolidColorBrush x:Key="SidebarBrush" Color="#070D17" />
+    <SolidColorBrush x:Key="SuccessBrush" Color="#34D399" />
+    <SolidColorBrush x:Key="WarningBrush" Color="#FBBF24" />
+    <SolidColorBrush x:Key="DangerBrush" Color="#F87171" />
+
+    <!-- Surfaces and text -->
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#0E1828" />
+    <SolidColorBrush x:Key="SurfaceAltBrush" Color="#162236" />
+    <SolidColorBrush x:Key="SurfaceHoverBrush" Color="#1B2A40" />
+    <SolidColorBrush x:Key="InputBackgroundBrush" Color="#0E1828" />
+    <SolidColorBrush x:Key="InputBorderBrush" Color="#263750" />
+    <SolidColorBrush x:Key="SecondaryTextBrush" Color="#C5D2E4" />
+    <SolidColorBrush x:Key="TertiaryTextBrush" Color="#7F95B0" />
+    <SolidColorBrush x:Key="PlaceholderTextBrush" Color="#62758F" />
+    <SolidColorBrush x:Key="PrimaryTextBrush" Color="#93C5FD" />
+    <SolidColorBrush x:Key="SuccessTextBrush" Color="#34D399" />
+    <SolidColorBrush x:Key="DangerTextBrush" Color="#F87171" />
+    <SolidColorBrush x:Key="WarningTextBrush" Color="#F2C97D" />
+    <SolidColorBrush x:Key="WarningAccentBrush" Color="#FBBF24" />
+    <SolidColorBrush x:Key="PurpleTextBrush" Color="#C4B5FD" />
+    <SolidColorBrush x:Key="OrangeTextBrush" Color="#FDBA74" />
+    <SolidColorBrush x:Key="TealTextBrush" Color="#5EEAD4" />
+
+    <!-- Soft accent surfaces -->
+    <SolidColorBrush x:Key="SoftPrimaryBrush" Color="#16294A" />
+    <SolidColorBrush x:Key="SoftTealBrush" Color="#0F2C2B" />
+    <SolidColorBrush x:Key="SoftSuccessBrush" Color="#0F2C25" />
+    <SolidColorBrush x:Key="SoftDangerBrush" Color="#3A1B1F" />
+    <SolidColorBrush x:Key="SoftWarningBrush" Color="#3A2A14" />
+    <SolidColorBrush x:Key="SoftPurpleBrush" Color="#2A1F45" />
+    <SolidColorBrush x:Key="SoftOrangeBrush" Color="#3A2416" />
+    <SolidColorBrush x:Key="DangerSoftBorderBrush" Color="#5A2A2E" />
+
+    <!-- Warning panel -->
+    <SolidColorBrush x:Key="WarningPanelBrush" Color="#2A2113" />
+    <SolidColorBrush x:Key="WarningPanelBorderBrush" Color="#6B5320" />
+
+    <!-- Window / chrome -->
+    <SolidColorBrush x:Key="WindowBorderBrush" Color="#223047" />
+    <SolidColorBrush x:Key="TopBarTextBrush" Color="#8FA3BD" />
+    <SolidColorBrush x:Key="LogoBackgroundBrush" Color="#050B14" />
+    <SolidColorBrush x:Key="LogoBorderBrush" Color="#1E3554" />
+
+    <!-- Popup / combo -->
+    <SolidColorBrush x:Key="PopupBackgroundBrush" Color="#121E30" />
+    <SolidColorBrush x:Key="PopupBorderBrush" Color="#2B3B52" />
+    <SolidColorBrush x:Key="PopupHoverBrush" Color="#1B2A40" />
+    <SolidColorBrush x:Key="PopupSelectedBrush" Color="#1E3A5F" />
+    <SolidColorBrush x:Key="PopupTextBrush" Color="#E8EEF7" />
+
+    <!-- Toggles -->
+    <SolidColorBrush x:Key="SwitchTrackBrush" Color="#263750" />
+    <SolidColorBrush x:Key="SwitchTrackOnBrush" Color="#3B82F6" />
+    <SolidColorBrush x:Key="SwitchThumbBrush" Color="#F4F8FF" />
+    <SolidColorBrush x:Key="SwitchBorderBrush" Color="#3A4D66" />
+
+    <!-- About hero -->
+    <LinearGradientBrush x:Key="AboutHeroBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#121E30" Offset="0" />
+        <GradientStop Color="#0E2A2A" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="AboutHeroBorderBrush" Color="#22384C" />
+
+    <!-- Fixed brand gradients -->
+    <LinearGradientBrush x:Key="SidebarGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#050B14" Offset="0" />
+        <GradientStop Color="#081525" Offset="0.55" />
+        <GradientStop Color="#040A12" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="HeroGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#0B1629" Offset="0" />
+        <GradientStop Color="#12305C" Offset="0.62" />
+        <GradientStop Color="#0F4B5C" Offset="1" />
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="AccentGradient" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#3B82F6" Offset="0" />
+        <GradientStop Color="#2DD4BF" Offset="1" />
+    </LinearGradientBrush>
+
+    <DropShadowEffect x:Key="CardShadowEffect" BlurRadius="30" ShadowDepth="7" Direction="270"
+                      Color="#000000" Opacity="0.32" />
+</ResourceDictionary>

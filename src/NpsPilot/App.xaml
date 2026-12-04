@@ -1,0 +1,23 @@
+<Application x:Class="NpsPilot.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="clr-namespace:NpsPilot.Infrastructure"
+             ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Themes/LightTheme.xaml" />
+                <ResourceDictionary Source="Themes/Theme.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <converters:BoolToVisibilityConverter x:Key="BoolToVisibility" />
+            <converters:InverseBoolToVisibilityConverter x:Key="InverseBoolToVisibility" />
+            <converters:NullToVisibilityConverter x:Key="NullToVisibility" />
+            <converters:NullToInverseVisibilityConverter x:Key="NullToInverseVisibility" />
+            <converters:EmptyStringToVisibilityConverter x:Key="EmptyStringToVisibility" />
+            <converters:PhaseToBrushConverter x:Key="PhaseToBrush" />
+            <converters:CountToVisibilityConverter x:Key="CountToVisibility" />
+            <converters:ComboBoxSelectionConverter x:Key="ComboBoxSelection" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
